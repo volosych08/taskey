@@ -1,6 +1,6 @@
 {
   "name": "yourname/maestro",
-  "type": "framework",
+  "type": "Framework",
   "version": "0.1",
   "autoload": {
     "psr-4": {
